@@ -1,16 +1,16 @@
 import React, { useState } from 'react';
 
 // regular packages
-import regular1 from "../../../../public/Packages Premium/pr1.webp"
+import regular1 from "../../../../public/Packages Premium/pr4.webp"
 import regular2 from "../../../../public/Packages Premium/pr2.webp"
 import regular3 from "../../../../public/Packages Premium/pr3.webp"
-import regular4 from "../../../../public/Packages Premium/pr4.webp"
+import regular4 from "../../../../public/Packages Premium/pr1.webp"
 
 // premium packages
-import premium1 from "../../../../public/Packages-regular/rg4.webp"
+import premium1 from "../../../../public/Packages-regular/rg1.webp"
 import premium2 from "../../../../public/Packages-regular/rg2.webp"
 import premium3 from "../../../../public/Packages-regular/rg3.webp"
-import premium4 from "../../../../public/Packages-regular/rg1.webp"
+import premium4 from "../../../../public/Packages-regular/rg4.webp"
 
 // outdoor packages 
 import outdoorPackages1 from "../../../../public/package-outdoor/1.webp"
